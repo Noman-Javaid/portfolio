@@ -1,6 +1,6 @@
 "use client";
 
-import { FaGithub, FaLinkedin, FaEnvelope, FaArrowRight } from "react-icons/fa";
+import { FaGithub, FaLinkedin, FaEnvelope, FaArrowRight, FaDownload } from "react-icons/fa";
 import { personalInfo } from "@/data/portfolio";
 import Image from "next/image";
 import { useEffect, useState } from "react";
@@ -72,30 +72,38 @@ const Hero = () => {
               </h1>
               <div className="inline-block">
                 <h2 className="text-xl sm:text-2xl md:text-3xl font-medium text-slate-600 border-l-4 border-slate-900 pl-4">
-                  Full-Stack Software Engineer
+                Technical Lead | MERN | AI/RAG | System Design and Architect
                 </h2>
               </div>
             </div>
 
             {/* Professional Description */}
             <p className="text-base sm:text-lg text-slate-600 leading-relaxed max-w-xl mx-auto lg:mx-0">
-              Specialized in building scalable web applications using <span className="font-semibold text-slate-900">Next.js</span>, <span className="font-semibold text-slate-900">Ruby on Rails</span>, and <span className="font-semibold text-slate-900">MERN Stack</span>. Delivering enterprise-grade solutions with <span className="font-semibold text-slate-900">3+ years</span> of professional experience.
+              Building scalable web applications, intelligent systems, and practical AI-powered solutions with <span className="font-semibold text-slate-900">Next.js</span>, <span className="font-semibold text-slate-900">Ruby on Rails</span>, <span className="font-semibold text-slate-900">MERN Stack</span>, and <span className="font-semibold text-slate-900">RAG</span>.
             </p>
 
             {/* CTA Buttons - Professional Style */}
-            <div className="flex flex-col sm:flex-row gap-4 pt-2 justify-center lg:justify-start">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4 pt-2 justify-center lg:justify-start">
               <a
                 href="#projects"
-                className="group inline-flex items-center justify-center gap-2 px-8 py-4 bg-slate-900 text-white font-medium rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5"
+                className="group inline-flex items-center justify-center gap-2 px-6 py-4 bg-slate-900 text-white font-medium rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-0.5"
               >
                 View My Work
                 <FaArrowRight className="group-hover:translate-x-1 transition-transform duration-300 text-sm" />
               </a>
               <a
                 href="#contact"
-                className="inline-flex items-center justify-center gap-2 px-8 py-4 bg-white border-2 border-slate-900 text-slate-900 font-medium rounded-lg hover:bg-slate-900 hover:text-white transition-all duration-300"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 bg-white border-2 border-slate-900 text-slate-900 font-medium rounded-lg hover:bg-slate-900 hover:text-white transition-all duration-300"
               >
                 Get in Touch
+              </a>
+              <a
+                href={personalInfo.resume}
+                download="Noman_Javaid_Resume.pdf"
+                className="inline-flex items-center justify-center gap-2 px-6 py-4 bg-white border-2 border-slate-900 text-slate-900 font-medium rounded-lg hover:bg-slate-900 hover:text-white transition-all duration-300"
+              >
+                Download Resume
+                <FaDownload className="text-sm" />
               </a>
             </div>
 

@@ -23,7 +23,7 @@ const Footer = () => {
               {personalInfo.name.split(' ')[0]}<br />{personalInfo.name.split(' ').slice(1).join(' ')}
             </h3>
             <p className="text-slate-400 text-sm sm:text-base leading-relaxed mb-6">
-              Full-Stack Software Engineer specializing in building exceptional digital experiences.
+            Technical Lead | MERN | AI/RAG | System Design and Architect specializing in building exceptional digital experiences.
             </p>
             <div className="flex gap-3">
               <a

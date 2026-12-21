@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "ai-color-palette",
+        "value": "*",
+        "files": [
+          "data/portfolio.ts"
+        ],
+        "createdAt": "2026-12-21T09:46:12.414Z",
+        "reason": "Existing project card accent colors; this change only adds skill names and does not alter the palette."
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "components/sections/Hero.tsx"
+        ],
+        "createdAt": "2026-12-21T10:12:44.125Z",
+        "reason": "Existing hero name gradient is incumbent portfolio styling; this edit only updates the specialty description."
+      }
+    ]
+  }
+}

@@ -55,10 +55,28 @@ const About = () => {
         <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-start mb-12 sm:mb-16">
           {/* Profile Text & Stats */}
           <AnimatedSection animation="fade-right" className="space-y-6">
-            <div className="bg-white border-2 border-slate-200 rounded-xl sm:rounded-2xl p-6 sm:p-8 hover:shadow-2xl hover:border-slate-300 transition-all duration-500">
+            <div className="bg-white border-2 border-slate-200 rounded-xl sm:rounded-2xl p-6 sm:p-8 hover:shadow-2xl hover:border-slate-300 transition-all duration-500 space-y-5">
               <p className="text-base sm:text-lg text-slate-700 leading-relaxed">
                 {profile.summary}
               </p>
+              <p className="text-base sm:text-lg text-slate-700 leading-relaxed">
+                {profile.expertiseIntro}
+              </p>
+              {profile.expertise.map((section) => (
+                <div key={section.title} className="space-y-2">
+                  <h3 className="text-base sm:text-lg font-bold text-slate-900">{section.title}</h3>
+                  <ul className="space-y-1.5 list-disc pl-5 text-sm sm:text-base text-slate-700 leading-relaxed">
+                    {section.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+              {profile.closing.map((paragraph) => (
+                <p key={paragraph} className="text-base sm:text-lg text-slate-700 leading-relaxed">
+                  {paragraph}
+                </p>
+              ))}
             </div>
 
             {/* Professional Stats */}
