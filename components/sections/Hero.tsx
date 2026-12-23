@@ -149,7 +149,7 @@ const Hero = () => {
                 <div className="relative">
                   <div className="relative w-64 h-64 sm:w-72 sm:h-72 lg:w-80 lg:h-80 overflow-hidden rounded-full border-4 border-white shadow-2xl ring-4 ring-slate-100">
                     <Image
-                      src="/profile-image.jpeg"
+                      src="/profile-image-2.png"
                       alt="M Noman Javaid"
                       width={320}
                       height={320}
